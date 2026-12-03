@@ -1,5 +1,5 @@
 class Igvlink < Formula
-  desc "Magically open igv:// links in IGV desktop, starting IGV when it is not running"
+  desc "Magically open igv:// links in IGV, starting IGV when it is not running"
   homepage "https://github.com/clintval/igvlink"
   url "https://github.com/clintval/igvlink/archive/refs/tags/0.1.0.tar.gz"
   sha256 "0000000000000000000000000000000000000000000000000000000000000000"
