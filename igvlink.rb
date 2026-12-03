@@ -14,6 +14,9 @@ class Igvlink < Formula
 
   def caveats
     <<~EOS
+      igvlink needs IGV desktop 2.17 or newer:
+        brew install --cask igv
+
       Register igvlink once so igv:// links open IGV:
         igvlink register
     EOS
