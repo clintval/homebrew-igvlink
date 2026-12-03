@@ -2,7 +2,7 @@ class Igvlink < Formula
   desc "Magically open igv:// links in IGV, starting IGV when it is not running"
   homepage "https://github.com/clintval/igvlink"
   url "https://github.com/clintval/igvlink/archive/refs/tags/0.1.0.tar.gz"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "d406072a9627ae8361d52bf228f31cc3e9a46f77903efc0d6c48f4554e36d5c8"
   license "MIT"
   head "https://github.com/clintval/igvlink.git", branch: "main"
 
